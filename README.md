@@ -210,9 +210,6 @@ SYNC_CONSTANTS = {
 - Single server instance
 - Suitable for small to medium rooms (~50 users)
 
-## License
-
-MIT - Use freely, no warranties.
 
 ## Contributing
 
