@@ -142,9 +142,9 @@ For chat persistence, set up a free PostgreSQL database on [Neon](https://neon.t
 ```bash
 # server/.env (create this file)
 DATABASE_URL=postgresql://user:pass@host/dbname?sslmode=require
+currently this dont have database
 ```
 
-The server works without a database - chat will be in-memory only.
 
 ## Protocol
 
