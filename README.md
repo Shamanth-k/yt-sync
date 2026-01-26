@@ -249,7 +249,7 @@ If you find a bug or have a feature request, please [open an issue](https://gith
 ### Community
 
 - Be respectful and constructive in all interactions.
-- Follow the [Code of Conduct](CODE_OF_CONDUCT.md) (if available).
+- Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ---
 
